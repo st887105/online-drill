@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>車城國小｜停課不停學演練</title>
+<meta name="description" content="車城國小三、四年級停課不停學線上同步演練：通知單與平板借用單下載、注意事項、歷年成果。">
+<link rel="icon" href="assets/onion.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* 車城國小共用版面 v1.0（演練網站色票） */
+:root{color-scheme:light;
+  --cc-main:#1f6b2d;--cc-main-ink:#fff;--cc-accent:#b4490a;--navy:#1b3a6b;--cream:#fff3cf;
+  --cc-bg:#fbfaf5;--cc-card:#fff;--cc-ink:#1d2620;--cc-soft:#4b5850;--cc-line:#d5dbd0;
+  --cc-ok:#166534;--cc-ok-bg:#dcfce7;--cc-warn:#8a3b06;--cc-warn-bg:#ffe8c7;
+  --cc-fs-min:.875rem;--cc-fs-sub:1rem;--cc-fs-body:1.125rem;--cc-fs-h3:1.25rem;--cc-fs-h2:1.625rem;--cc-fs-h1:clamp(2rem,6vw,3.25rem);
+  --cc-s1:8px;--cc-s2:12px;--cc-s3:16px;--cc-s4:24px;--cc-s5:40px;--cc-tap:48px}
+*,::before,::after{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body.cc{margin:0;background:var(--cc-bg);color:var(--cc-ink);font:400 var(--cc-fs-body)/1.7 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-wrap:anywhere}
+.cc img{max-width:100%;height:auto;display:block}
+.cc h1,.cc h2,.cc h3{line-height:1.3;margin:0;text-wrap:balance}
+.cc h1{font-size:var(--cc-fs-h1);font-weight:900}.cc h2{font-size:var(--cc-fs-h2);font-weight:900}.cc h3{font-size:var(--cc-fs-h3)}
+.cc p,.cc ul,.cc ol{margin:0}
+.cc-wrap{width:100%;max-width:1120px;margin-inline:auto;padding-inline:var(--cc-s3)}
+.cc-wrap.wide{max-width:1500px}.cc-wrap.slim{max-width:760px}
+.cc-stack{display:grid;gap:var(--cc-s3);grid-template-columns:minmax(0,1fr)}
+.sec{padding-block:var(--cc-s5)}
+.cc-sub{font-size:var(--cc-fs-sub);color:var(--cc-soft)}
+.cc-card{background:var(--cc-card);border:1px solid var(--cc-line);border-radius:14px;padding:var(--cc-s3)}
+/* 頁首 */
+.cc-head{background:var(--cc-main);color:#fff;position:sticky;top:0;z-index:20}
+.cc-head .cc-wrap{display:flex;flex-wrap:wrap;align-items:center;gap:var(--cc-s1) var(--cc-s2);padding-block:var(--cc-s1)}
+.cc-title{flex:1 1 11rem;font-weight:700;font-size:var(--cc-fs-h3);line-height:1.35}
+.cc-ver{font-size:var(--cc-fs-min);font-weight:400;white-space:nowrap}
+.cc-btn.cc-menu-btn{display:none}
+.cc-nav{display:flex;flex-wrap:wrap;gap:4px}
+.cc-nav a{color:inherit;text-decoration:none;font-size:var(--cc-fs-sub);min-height:44px;padding:0 14px;display:flex;align-items:center;border-radius:10px}
+.cc-nav a:hover{background:rgba(255,255,255,.14)}.cc-nav a[aria-current]{background:#fff;color:var(--cc-main);font-weight:700}
+/* 按鈕與輸入 */
+.cc-btn{min-height:var(--cc-tap);padding:8px 18px;border:1px solid #8b9890;border-radius:12px;background:var(--cc-card);color:var(--cc-ink);font-family:inherit;font-weight:700;font-size:var(--cc-fs-body);line-height:1.3;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.cc-btn.main{background:var(--cc-accent);border-color:var(--cc-accent);color:#fff}
+.cc-btn.on{background:var(--cc-main);border-color:var(--cc-main);color:#fff}
+.cc :focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+.cc-field{display:grid;gap:4px;align-content:start}.cc-field>.lb{font-weight:700;font-size:var(--cc-fs-sub);display:flex;align-items:center;gap:6px;min-height:30px}
+.cc-input{width:100%;min-height:var(--cc-tap);padding:8px 14px;border:1px solid #7d8a82;border-radius:12px;background:#fff;color:inherit;font:inherit}
+textarea.cc-input{min-height:110px;resize:vertical}
+.cc-row{display:flex;flex-wrap:wrap;gap:var(--cc-s1);align-items:center}
+.cc-tag{display:inline-block;font-size:var(--cc-fs-min);font-weight:700;padding:2px 10px;border-radius:99px;background:var(--cc-warn-bg);color:var(--cc-warn);white-space:nowrap}
+.cc-tag.ok{background:var(--cc-ok-bg);color:var(--cc-ok)}
+/* 首頁 */
+.hero{background:var(--cream);border-bottom:1px solid #ecd79a}
+.hero .cc-wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:var(--cc-s4);align-items:end;padding-top:var(--cc-s5)}
+.hero .tx{padding-bottom:var(--cc-s5);display:grid;gap:var(--cc-s3)}
+.hero .big{font-size:clamp(1.375rem,3.6vw,1.875rem);font-weight:700;color:var(--navy);line-height:1.45}
+.hero img{width:min(100%,330px);margin-inline:auto}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--cc-s3)}
+.steps li{border-top:5px solid var(--cc-main);padding-top:var(--cc-s2)}
+.steps b{display:block;font-size:var(--cc-fs-h3);color:var(--navy)}
+.files{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:var(--cc-s4);align-items:start}
+.files img{border:1px solid var(--cc-line);border-radius:12px}
+.file{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:var(--cc-s2);align-items:center;padding-block:var(--cc-s3);border-bottom:1px solid var(--cc-line)}
+.file:first-child{padding-top:0}
+/* 摺疊面板 */
+details{border:1px solid var(--cc-line);border-radius:14px;background:#fff}
+summary{min-height:56px;padding:12px 16px;font-weight:700;font-size:var(--cc-fs-h3);cursor:pointer;display:flex;gap:12px;align-items:center;list-style:none}
+summary::-webkit-details-marker{display:none}summary::after{content:"＋";margin-left:auto;color:var(--cc-main);font-weight:900}details[open] summary::after{content:"－"}
+details>div{padding:0 16px 16px}details ul,details ol{padding-inline-start:1.4em;display:grid;gap:8px}
+/* 提示框 */
+.tip-b{width:30px;height:30px;border-radius:50%;border:2px solid var(--navy);background:#fff;color:var(--navy);font-family:inherit;font-weight:700;font-size:16px;line-height:1;cursor:pointer;padding:0;position:relative}
+.tip-b::after{content:"";position:absolute;inset:-9px}
+.tip{background:var(--navy);color:#fff;font-size:var(--cc-fs-sub);padding:10px 14px;border-radius:10px;font-weight:400}
+/* 填報 */
+.who-bar{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;background:#e8f1e6;border-radius:12px;padding:10px 16px;font-size:var(--cc-fs-sub)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--cc-s3)}
+.sum{background:var(--cream);border-radius:14px;padding:var(--cc-s3);display:flex;flex-wrap:wrap;gap:4px 24px;align-items:baseline}
+.sum b{font-size:1.75rem;font-weight:900;color:var(--navy)}
+.rs{display:grid;gap:0}.rs>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding-block:8px;border-bottom:1px solid var(--cc-line)}
+.num{display:flex;align-items:center;gap:4px}.num button{width:48px;height:48px;border-radius:12px;border:1px solid #8b9890;background:#fff;font-family:inherit;font-weight:700;font-size:24px;line-height:1;color:var(--cc-main);cursor:pointer}.num output{width:2.4em;text-align:center;font-weight:900;font-size:1.375rem}
+.left{font-weight:700}.left.bad{color:#a32d0b}.left.good{color:var(--cc-ok)}
+.pics{display:flex;flex-wrap:wrap;gap:8px}.pics img{width:120px;height:90px;object-fit:cover;border-radius:10px;border:1px solid var(--cc-line)}
+/* 成果 */
+.bars{display:grid;gap:10px}.bar{display:grid;grid-template-columns:12.5em minmax(0,1fr);gap:12px;align-items:center}
+.bar .t{line-height:1.35}.bar .t span{display:block;font-size:var(--cc-fs-min);color:var(--cc-soft)}
+.trk{background:#e9ede4;border-radius:8px;height:44px;position:relative;overflow:hidden}
+.trk i{display:flex;align-items:center;justify-content:flex-end;height:100%;background:var(--cc-main);border-radius:8px;color:#fff;font-style:normal;font-weight:700;padding-inline:12px;white-space:nowrap}
+.trk.old i{background:#5b6f8f}.trk.wait{background:repeating-linear-gradient(135deg,#f1ead2 0 10px,#fbf6e6 10px 20px);display:flex;align-items:center;padding-inline:12px;font-size:var(--cc-fs-sub);color:#5e4a12}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--cc-s3)}
+.ph{border-radius:14px;overflow:hidden;border:1px solid var(--cc-line);background:#fff}.ph svg{display:block;width:100%}.ph p{padding:10px 14px;font-size:var(--cc-fs-sub)}
+/* 管理表格：班級固定，內容不裁切 */
+.cc-table{overflow:auto;border:1px solid var(--cc-line);border-radius:14px;background:#fff}
+.cc-table table{border-collapse:separate;border-spacing:0;width:100%;font-size:var(--cc-fs-sub);line-height:1.6}
+.cc-table th,.cc-table td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--cc-line);background:#fff}
+.cc-table thead th{background:var(--cc-main);color:#fff;white-space:nowrap}
+.cc-table .who{position:sticky;left:0;z-index:1;font-weight:900;white-space:nowrap;box-shadow:2px 0 0 var(--cc-line)}
+.cc-table td.n{white-space:nowrap}.cc-table .ans{min-width:15rem}
+.cc-table tr:last-child td{border-bottom:0}
+.qa{padding-block:12px;border-top:1px solid var(--cc-line)}.qa b{display:block;font-size:var(--cc-fs-sub);color:var(--cc-soft)}
+.sk{display:grid;gap:10px}.sk i{height:48px;border-radius:12px;background:linear-gradient(90deg,#e8ece3 25%,#f5f7f1 50%,#e8ece3 75%);background-size:300% 100%;animation:sk 1.2s linear infinite}@keyframes sk{from{background-position:100% 0}to{background-position:0 0}}
+@media (max-width:760px){
+  .cc-btn.cc-menu-btn{display:inline-flex;font-size:var(--cc-fs-sub)}
+  .cc-nav{display:none;flex:1 0 100%;flex-direction:column}.cc-nav.open{display:flex}.cc-nav a{min-height:var(--cc-tap)}
+  .sec{padding-block:var(--cc-s4)}
+  .hero .cc-wrap{grid-template-columns:minmax(0,1fr);padding-top:var(--cc-s4);gap:0}.hero .tx{padding-bottom:var(--cc-s2)}.hero img{width:190px}
+  .hero .cc-btn{flex:1 1 100%}
+  .steps{grid-template-columns:minmax(0,1fr)}.steps li{border-top:0;border-left:5px solid var(--cc-main);padding:0 0 0 14px}
+  .files,.grid3{grid-template-columns:minmax(0,1fr)}.file{grid-template-columns:minmax(0,1fr)}
+  .two{grid-template-columns:minmax(0,1fr)}
+  .bar{grid-template-columns:minmax(0,1fr);gap:4px}
+  .cc-table{overflow:visible;border:0;background:none}
+  .cc-table table,.cc-table tbody,.cc-table tr,.cc-table td{display:block;width:auto}.cc-table thead{display:none}
+  .cc-table tr{background:#fff;border:1px solid var(--cc-line);border-radius:14px;margin-bottom:12px;overflow:clip}
+  .cc-table td,.cc-table .ans{min-width:0;padding:8px 16px}.cc-table td.n{white-space:normal}
+  .cc-table td.who{position:static;box-shadow:none;background:var(--cc-main);color:#fff;font-size:var(--cc-fs-h3)}
+  .cc-table td:not(.who)::before{content:attr(data-l);display:block;font-size:var(--cc-fs-min);font-weight:700;color:var(--cc-soft)}
+}
+.cc-embed .cc-head{position:static}
+.cc-toast{position:sticky;bottom:12px;z-index:30;margin:12px auto;width:fit-content;max-width:calc(100% - 32px);padding:12px 18px;border-radius:12px;background:var(--navy);color:#fff;font-size:var(--cc-fs-sub)}
+.cc [hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.pcard{display:grid;gap:8px;width:220px}.pcard .im{aspect-ratio:4/3;border-radius:12px;border:1px solid var(--cc-line);background:#eef1ea center/cover no-repeat;display:grid;place-items:center;overflow:hidden;font-size:var(--cc-fs-sub);color:var(--cc-soft);padding:0;width:100%;cursor:pointer}
+.pcard .im img{width:100%;height:100%;object-fit:cover}
+.plist{display:flex;flex-wrap:wrap;gap:16px}.big-pic{background:#fff;border:1px solid var(--cc-line);border-radius:14px;padding:12px;display:grid;gap:12px;justify-items:center}.big-pic img{max-height:78vh;border-radius:8px}
+.cc-btn.sm{min-height:44px;font-size:var(--cc-fs-sub);padding:6px 14px}.cc-btn.del{color:#a32d0b;border-color:#a32d0b}.cc-btn:disabled{opacity:.55;cursor:wait}
+.msg{padding:12px 16px;border-radius:12px;background:var(--cc-warn-bg);color:var(--cc-warn);font-weight:700}.msg.ok{background:var(--cc-ok-bg);color:var(--cc-ok)}
+.cc-head .cc-btn{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}.cc-head .cc-btn.on{background:#fff;color:var(--cc-main);border-color:#fff}
+.sw{margin-right:16px;display:flex;gap:10px;align-items:center;min-height:48px;cursor:pointer}.sw input{width:26px;height:26px;accent-color:var(--cc-main)}
+@media (max-width:760px){.pcard{width:calc(50% - 8px)}.rep .cc-head{position:static}
+.cc-table tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.cc-table td.who,.cc-table td.ans,.cc-table td[colspan]{grid-column:1/-1}.cc-table td.who{position:sticky;top:0;z-index:2}}
+@media (max-width:420px){.pcard{width:100%}}
+.cc [hidden]{display:none!important}
+</style>
+</head>
+<body class="cc">
+<header class="cc-head"><div class="cc-wrap">
+  <div class="cc-title">車城國小｜停課不停學演練 <span class="cc-ver">v1.0</span></div>
+  <button class="cc-btn cc-menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">☰ 選單</button>
+  <nav class="cc-nav" id="nav"><a href="#home">今年演練</a><a href="#notes">注意事項</a><a href="#past">歷年成果</a><a data-report>導師填報</a></nav>
+</div></header>
+
+<main>
+<section data-page="home">
+  <div class="hero"><div class="cc-wrap"><div class="tx">
+    <p><span class="cc-tag" id="yr"></span> <span class="cc-tag ok" id="cd"></span></p>
+    <h1 id="h1"></h1>
+    <p class="big" id="when"></p>
+    <p>全班到齊就可以提前結束，讓大家早點休息。</p>
+    <div class="cc-row"><a class="cc-btn main" href="#dl" data-scroll="dl">下載通知單和借用單</a><a class="cc-btn" data-report>導師填報人數</a></div>
+  </div><img src="assets/onion.png" alt="洋蔥寶寶舉起手指提醒大家" width="451" height="620"></div></div>
+  <div class="cc-wrap sec cc-stack">
+    <h2>導師當晚這樣做</h2>
+    <ol class="steps">
+      <li><b><span data-s></span> 前</b>提前打開班級 Classroom 的 Meet，確認學生看得到加入按鈕。</li>
+      <li><b><span data-s></span> 開始</b>協助點名。等人到齊時，可以上一小段課，內容不限。</li>
+      <li><b>到齊就結束</b>最晚 <span data-e></span> 下線。</li>
+      <li><b>結束後</b>回來填未上線的人數和原因，照片想交再交。</li>
+    </ol>
+  </div>
+  <div class="cc-wrap sec cc-stack" id="dl" style="padding-top:0">
+    <h2>下載印製檔</h2>
+    <div class="files"><img src="assets/card.jpg" alt="洋蔥寶寶演練通知卡：116 年 1 月 4 日星期一晚上 7:00 到 7:30" width="720" height="679">
+      <div id="fileList"></div></div>
+  </div>
+</section>
+
+<section data-page="notes" hidden><div class="cc-wrap slim sec cc-stack">
+  <h2>演練注意事項</h2>
+  <p>這次演練是要看學生在家同步上課時，載具和帳號會遇到什麼狀況，停課時才來得及準備。</p>
+  <details open><summary>導師</summary><div><ul><li>提前上線，協助點名。</li><li>記錄未參與的人數與原因，到「導師填報」填寫。</li><li>全班到齊就可以提前結束，最晚 <span data-e></span>。</li><li>學生上線時間不同，等人時可以進行一小段課程。</li></ul></div></details>
+  <details><summary>科任教師</summary><div><ul><li>請務必加入任教班級的 Google Classroom。</li><li>歡迎當晚選任教的其中一班上線觀看。</li></ul></div></details>
+  <details><summary>家長通知單與借平板</summary><div><ul><li>通知單由網管統一製作，12/28 起陸續發給各班，學校臉書同步公告。</li><li>家中沒有載具的學生，可以向導師登記借平板。</li><li>借用期間要負保管責任，在預計歸還日期前交回導師。借用單由導師自行保管。</li></ul></div></details>
+  <details><summary>Meet 一直顯示「等待主辦人加入」</summary><div class="cc-stack"><p>到班級 Classroom 重設 Meet 連結，讓導師自己成為會議主辦人，再請學生重新加入。</p><p><a class="cc-btn" href="https://sites.google.com/cces.ptc.edu.tw/cces10801/%E7%B7%9A%E4%B8%8A%E5%B9%B3%E5%8F%B0%E5%B8%B3%E8%99%9F/google%E6%95%99%E8%82%B2%E7%89%88%E5%B8%B3%E8%99%9F%E4%BD%BF%E7%94%A8%E8%AA%AA%E6%98%8E/google%E6%95%99%E8%82%B2%E7%89%88%E5%B8%B3%E8%99%9F%E5%9C%A8classroom-%E4%B8%AD%E7%99%BC%E8%B5%B7%E8%A6%96%E8%A8%8A%E6%9C%83%E8%AD%B0">看操作說明</a></p></div></details>
+  <details><summary>學生怎麼上線</summary><div><ol><li>用學校 Google 帳號登入。</li><li>打開班級的 Google Classroom。</li><li>按 Meet 的「加入」。</li><li>老師點完名、說可以離開，再下線。</li></ol></div></details>
+</div></section>
+
+<section data-page="past" hidden><div class="cc-wrap sec cc-stack">
+  <h2>歷年上線率</h2>
+  <div class="bars" id="bars" aria-live="polite"></div>
+  <p class="cc-sub">上線率是完成上線人數除以全部人數，數字來自學校歷年回報表。109、110 學年度是三到六年級非同步演練，做法不同，不適合直接比較。</p>
+  <h2 style="margin-top:24px">演練照片</h2>
+  <p>只有管理者核可的照片會出現在這裡，看得到學生臉或姓名的不放。</p>
+  <div class="grid3" id="phs"></div>
+</div></section>
+
+</main>
+<footer class="cc-wrap cc-sub" style="padding-block:24px;border-top:1px solid var(--cc-line)">車城國小資訊老師徐吉德整理製作@2026｜<button class="cc-btn sm" id="verB" aria-expanded="false" aria-controls="ver">v1.0 更新紀錄</button><ul id="ver" hidden></ul></footer>
+<div class="cc-toast" id="toast" role="status" hidden></div>
+
+<script>
+{
+/* ═════ 部署後填這兩個網址 ═════ */
+const PUBLIC_API='https://script.google.com/macros/s/AKfycbxs98Xx9Hu4Ps5rcd-v8Bz5XQrY6YSJ_eIdIO8xUlP0gquYiRL_Y3qna2nUiWF9_mreWQ/exec';   // 公開資料部署（所有人）
+const REPORT_URL='https://script.google.com/a/macros/cces.ptc.edu.tw/s/AKfycbyqDvRU4vx-tt2BOKmYZa4V8pRw_06J5QcAmSo4iyfyU6oWJPYnvodAs55M2egAOLhgag/exec';   // 教師填報部署（車城國小網域）
+/* ═════ 後端連不上時用這份。平常以試算表「設定」為準 ═════ */
+const BASE={year:'115 學年度',date:'2027-01-04',start:'19:00',end:'19:30',now:null,photos:[],past:[
+ {year:'114 學年度',when:'2026 年 1 月',who:'三、四年級同步',on:56,all:71},{year:'113 學年度',when:'2025 年 1 月',who:'三、四年級同步',on:62,all:79},
+ {year:'112 學年度',when:'2024 年 1 月',who:'三、四年級同步',on:61,all:69},{year:'111 學年度',when:'2023 年 1 月',who:'三、四年級同步',on:61,all:67},
+ {year:'110 學年度',when:'',who:'三到六年級非同步',on:124,all:167},{year:'109 學年度',when:'',who:'三到六年級非同步',on:112,all:167}]};
+const FILES=[['家長通知單','洋蔥寶寶通知卡，A4 一頁六張，印好沿虛線剪開。','Word','files/notice-a4-6up.docx','停課不停學演練_通知卡_A4六張.docx'],
+ ['平板借用單','A4 一頁兩張，家長簽名後由導師保管。','Word','files/tablet-loan-form.docx','停課不停學演練_平板借用單_A4兩張.docx'],
+ ['通知卡圖片','可以直接貼到班級群組。','PNG 圖片','files/notice-card.png','停課不停學演練_洋蔥寶寶通知卡.png']];
+const LOG=[['v1.0','2026-12-26','初版：下載印製檔、注意事項、歷年成果、教師填報與照片核可。']];
+const $=i=>document.getElementById(i),all=s=>document.querySelectorAll(s),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let tm;const toast=t=>{$('toast').textContent=t;$('toast').hidden=false;clearTimeout(tm);tm=setTimeout(()=>$('toast').hidden=true,4000)};
+let nCb=0;const jsonp=q=>new Promise((ok,no)=>{const n='cb_'+Date.now()+'_'+nCb++,s=document.createElement('script'),end=f=>{clearTimeout(t);delete window[n];window[n]=()=>{};s.remove();f()},t=setTimeout(()=>end(()=>no(new Error('逾時'))),25000);window[n]=d=>end(()=>d&&d.ok?ok(d):no(new Error(d&&d.msg||'讀取失敗')));s.onerror=()=>end(()=>no(new Error('連線失敗')));s.src=PUBLIC_API+'?'+new URLSearchParams({...q,callback:n});document.head.append(s)});
+const pm=t=>{const [h,m]=t.split(':').map(Number);return (h>=18?'晚上 ':h>=12?'下午 ':'上午 ')+(h>12?h-12:h)+(m?':'+String(m).padStart(2,'0'):' 點')};
+const s7=t=>{const [h,m]=t.split(':').map(Number);return (h>12?h-12:h)+':'+String(m).padStart(2,'0')};
+function draw(d){const [y,m,dd]=d.date.split('-').map(Number),D=new Date(y,m-1,dd),n=new Date(),k=Math.round((D-new Date(n.getFullYear(),n.getMonth(),n.getDate()))/864e5);
+$('yr').textContent=d.year;$('cd').textContent=k>0?`還有 ${k} 天`:k==0?'就是今天':'演練完成';$('h1').textContent=`${m} 月 ${dd} 日${pm(d.start)}，三、四年級線上見`;$('when').textContent=`${y}/${m}/${dd}（${'日一二三四五六'[D.getDay()]}）${d.start} 開始，最晚 ${d.end} 結束`;
+all('[data-s]').forEach(e=>e.textContent=s7(d.start));all('[data-e]').forEach(e=>e.textContent=s7(d.end));
+const bar=(p,on)=>{const r=(p.on/p.all*100).toFixed(1);return `<div class="bar"><div class="t"><b>${esc(p.year)}</b><span>${esc([p.when,p.who].filter(Boolean).join('，'))}</span></div><div class="trk${/非同步/.test(p.who)?' old':''}"><i style="width:${Math.max(+r,45)}%">${+p.on} / ${+p.all} 人　${r}%</i></div></div>`};
+$('bars').innerHTML=(d.now&&d.now.all?bar({year:d.year,when:`${y} 年 ${m} 月`,who:'三、四年級同步',...d.now}):`<div class="bar"><div class="t"><b>${esc(d.year)}</b><span>${y} 年 ${m} 月</span></div><div class="trk wait">${k>=0?'演練後':'整理好後'}公布全校總數</div></div>`)+d.past.filter(p=>p.all>0).map(bar).join('')}
+$('fileList').innerHTML=FILES.map(f=>`<div class="file"><div><h3>${f[0]}</h3><p class="cc-sub">${f[1]}</p></div><a class="cc-btn" href="${f[3]}" download="${f[4]}">下載 ${f[2]}</a></div>`).join('');
+$('ver').innerHTML=LOG.map(l=>`<li>${l[0]}（${l[1]}）${l[2]}</li>`).join('');$('verB').onclick=()=>{$('ver').hidden=!$('ver').hidden;$('verB').setAttribute('aria-expanded',!$('ver').hidden)};
+draw(BASE);$('phs').innerHTML='<p class="cc-card">演練後，核可的照片會放在這裡。</p>';
+/* 照片：一張一張讀 */
+let ph=null,started=false;
+async function photos(){if(started||!ph||!ph.length)return;started=true;$('phs').innerHTML=ph.map(p=>`<div class="ph"><div class="sk" data-ph="${esc(p.id)}"><i style="height:200px;border-radius:0"></i></div><p>${esc(p.year)}</p></div>`).join('');
+for(const e of [...all('[data-ph]')])try{const d=await jsonp({action:'photo',id:e.dataset.ph});if(!/^data:image\/jpeg;base64,/.test(d.src))throw 0;const im=new Image;im.src=d.src;im.alt='演練照片';im.style.width='100%';e.replaceWith(im)}catch{e.closest('.ph').remove()}}
+const pages=[...all('[data-page]')].map(s=>s.dataset.page);
+function go(){const h=location.hash.slice(1),p=pages.includes(h)?h:'home';all('[data-page]').forEach(s=>s.hidden=s.dataset.page!=p);all('#nav a').forEach(a=>a.getAttribute('href')=='#'+p?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));$('nav').classList.remove('open');$('menuBtn').setAttribute('aria-expanded',false);if(p=='past')photos();if(h!='dl')scrollTo(0,0)}
+addEventListener('hashchange',go);
+document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;if(a.dataset.scroll){e.preventDefault();$(a.dataset.scroll).scrollIntoView({behavior:'smooth'})}if(a.hasAttribute('data-report')&&!REPORT_URL){e.preventDefault();toast('填報還沒開放，演練前會再通知導師')}});
+all('[data-report]').forEach(a=>a.href=REPORT_URL||'#home');
+all('a[href^="http"]').forEach(a=>{a.target='_blank';a.rel='noopener'});
+$('menuBtn').onclick=()=>$('menuBtn').setAttribute('aria-expanded',$('nav').classList.toggle('open'));
+if(self!==top)document.body.classList.add('cc-embed');
+go();
+if(PUBLIC_API)jsonp({action:'summary'}).then(d=>{draw(/^\d{4}-\d\d-\d\d$/.test(d.date)?d:{...d,date:BASE.date});ph=d.photos;if(location.hash=='#past')photos()}).catch(()=>{});
+}
+</script>
+</body>
+</html>
