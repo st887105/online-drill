@@ -138,7 +138,7 @@ details>div{padding:0 16px 16px}details ul,details ol{padding-inline-start:1.4em
 </head>
 <body class="cc">
 <header class="cc-head"><div class="cc-wrap">
-  <div class="cc-title">車城國小｜停課不停學演練 <span class="cc-ver">v1.4</span></div>
+  <div class="cc-title">車城國小｜停課不停學演練 <span class="cc-ver">v1.5</span></div>
   <button class="cc-btn cc-menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">☰ 選單</button>
   <nav class="cc-nav" id="nav"><a href="#home">今年演練</a><a href="#notes">注意事項</a><a href="#past">歷年成果</a><a data-report>導師填報</a></nav>
 </div></header>
@@ -188,7 +188,7 @@ details>div{padding:0 16px 16px}details ul,details ol{padding-inline-start:1.4em
 </div></section>
 
 </main>
-<footer class="cc-wrap cc-sub" style="padding-block:24px;border-top:1px solid var(--cc-line)">車城國小資訊老師徐吉德整理製作@2026｜<button class="cc-btn sm" id="verB" aria-expanded="false" aria-controls="ver">v1.4 更新紀錄</button><ul id="ver" hidden></ul></footer>
+<footer class="cc-wrap cc-sub" style="padding-block:24px;border-top:1px solid var(--cc-line)">車城國小資訊老師徐吉德整理製作@2026｜<button class="cc-btn sm" id="verB" aria-expanded="false" aria-controls="ver">v1.5 更新紀錄</button><ul id="ver" hidden></ul></footer>
 <div class="cc-toast" id="toast" role="status" hidden></div>
 
 <script>
@@ -204,7 +204,7 @@ const BASE={year:'115 學年度',date:'2027-01-04',start:'19:00',end:'19:30',now
 const FILES=[['家長通知單','洋蔥寶寶通知卡，A4 一頁六張，印好沿虛線剪開。','Word','files/notice-a4-6up.docx','停課不停學演練_通知卡_A4六張.docx'],
  ['平板借用單','A4 一頁兩張，家長簽名後由導師保管。','Word','files/tablet-loan-form.docx','停課不停學演練_平板借用單_A4兩張.docx'],
  ['通知卡圖片','可以直接貼到班級群組。','PNG 圖片','files/notice-card.png','停課不停學演練_洋蔥寶寶通知卡.png']];
-const LOG=[['v1.4','2026-12-28','填報可以先暫存，之後再送出，也可以關閉回到班級清單。'],['v1.3','2026-12-28','導師可以逐一填未上線學生的座號、姓名和原因，只有填的老師和管理者看得到。'],['v1.2','2026-12-28','登出改成只登出填報頁，不影響其他 Google 服務。'],['v1.1','2026-12-28','老師填報頁可以登出。'],['v1.0','2026-12-26','初版：下載印製檔、注意事項、歷年成果、教師填報與照片核可。']];
+const LOG=[['v1.5','2026-12-28','填報頁的「關閉」會關掉瀏覽器分頁。'],['v1.4','2026-12-28','填報可以先暫存，之後再送出。'],['v1.3','2026-12-28','導師可以逐一填未上線學生的座號、姓名和原因，只有填的老師和管理者看得到。'],['v1.2','2026-12-28','登出改成只登出填報頁，不影響其他 Google 服務。'],['v1.1','2026-12-28','老師填報頁可以登出。'],['v1.0','2026-12-26','初版：下載印製檔、注意事項、歷年成果、教師填報與照片核可。']];
 const $=i=>document.getElementById(i),all=s=>document.querySelectorAll(s),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let tm;const toast=t=>{$('toast').textContent=t;$('toast').hidden=false;clearTimeout(tm);tm=setTimeout(()=>$('toast').hidden=true,4000)};
 let nCb=0;const jsonp=q=>new Promise((ok,no)=>{const n='cb_'+Date.now()+'_'+nCb++,s=document.createElement('script'),end=f=>{clearTimeout(t);delete window[n];window[n]=()=>{};s.remove();f()},t=setTimeout(()=>end(()=>no(new Error('逾時'))),25000);window[n]=d=>end(()=>d&&d.ok?ok(d):no(new Error(d&&d.msg||'讀取失敗')));s.onerror=()=>end(()=>no(new Error('連線失敗')));s.src=PUBLIC_API+'?'+new URLSearchParams({...q,callback:n});document.head.append(s)});
