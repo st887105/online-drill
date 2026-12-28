@@ -125,7 +125,7 @@ details>div{padding:0 16px 16px}details ul,details ol{padding-inline-start:1.4em
 .plist{display:flex;flex-wrap:wrap;gap:16px}.big-pic{background:#fff;border:1px solid var(--cc-line);border-radius:14px;padding:12px;display:grid;gap:12px;justify-items:center}.big-pic img{max-height:78vh;border-radius:8px}
 .cc-btn.sm{min-height:44px;font-size:var(--cc-fs-sub);padding:6px 14px}.cc-btn.del{color:#a32d0b;border-color:#a32d0b}.cc-btn:disabled{opacity:.55;cursor:wait}
 .msg{padding:12px 16px;border-radius:12px;background:var(--cc-warn-bg);color:var(--cc-warn);font-weight:700}.msg.ok{background:var(--cc-ok-bg);color:var(--cc-ok)}
-.cc-head .cc-btn{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}.cc-head .cc-btn.on{background:#fff;color:var(--cc-main);border-color:#fff}
+.cc-head .cc-btn{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}.cc-head .cc-btn.on{background:#fff;color:var(--cc-main);border-color:#fff}.cc-head .msg .cc-btn{background:#fff;color:var(--cc-ink);border-color:#8b9890}.cc-head .msg .cc-btn.del{color:#a32d0b;border-color:#a32d0b}
 .sw{margin-right:16px;display:flex;gap:10px;align-items:center;min-height:48px;cursor:pointer}.sw input{width:26px;height:26px;accent-color:var(--cc-main)}
 @media (max-width:760px){.pcard{width:calc(50% - 8px)}.rep .cc-head{position:static}
 .cc-table tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.cc-table td.who,.cc-table td.ans,.cc-table td[colspan]{grid-column:1/-1}.cc-table td.who{position:sticky;top:0;z-index:2}}
@@ -135,7 +135,7 @@ details>div{padding:0 16px 16px}details ul,details ol{padding-inline-start:1.4em
 </head>
 <body class="cc">
 <header class="cc-head"><div class="cc-wrap">
-  <div class="cc-title">車城國小｜停課不停學演練 <span class="cc-ver">v1.0</span></div>
+  <div class="cc-title">車城國小｜停課不停學演練 <span class="cc-ver">v1.1</span></div>
   <button class="cc-btn cc-menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">☰ 選單</button>
   <nav class="cc-nav" id="nav"><a href="#home">今年演練</a><a href="#notes">注意事項</a><a href="#past">歷年成果</a><a data-report>導師填報</a></nav>
 </div></header>
@@ -185,7 +185,7 @@ details>div{padding:0 16px 16px}details ul,details ol{padding-inline-start:1.4em
 </div></section>
 
 </main>
-<footer class="cc-wrap cc-sub" style="padding-block:24px;border-top:1px solid var(--cc-line)">車城國小資訊老師徐吉德整理製作@2026｜<button class="cc-btn sm" id="verB" aria-expanded="false" aria-controls="ver">v1.0 更新紀錄</button><ul id="ver" hidden></ul></footer>
+<footer class="cc-wrap cc-sub" style="padding-block:24px;border-top:1px solid var(--cc-line)">車城國小資訊老師徐吉德整理製作@2026｜<button class="cc-btn sm" id="verB" aria-expanded="false" aria-controls="ver">v1.1 更新紀錄</button><ul id="ver" hidden></ul></footer>
 <div class="cc-toast" id="toast" role="status" hidden></div>
 
 <script>
@@ -201,7 +201,7 @@ const BASE={year:'115 學年度',date:'2027-01-04',start:'19:00',end:'19:30',now
 const FILES=[['家長通知單','洋蔥寶寶通知卡，A4 一頁六張，印好沿虛線剪開。','Word','files/notice-a4-6up.docx','停課不停學演練_通知卡_A4六張.docx'],
  ['平板借用單','A4 一頁兩張，家長簽名後由導師保管。','Word','files/tablet-loan-form.docx','停課不停學演練_平板借用單_A4兩張.docx'],
  ['通知卡圖片','可以直接貼到班級群組。','PNG 圖片','files/notice-card.png','停課不停學演練_洋蔥寶寶通知卡.png']];
-const LOG=[['v1.0','2026-12-26','初版：下載印製檔、注意事項、歷年成果、教師填報與照片核可。']];
+const LOG=[['v1.1','2026-12-28','老師填報頁可以登出。'],['v1.0','2026-12-26','初版：下載印製檔、注意事項、歷年成果、教師填報與照片核可。']];
 const $=i=>document.getElementById(i),all=s=>document.querySelectorAll(s),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let tm;const toast=t=>{$('toast').textContent=t;$('toast').hidden=false;clearTimeout(tm);tm=setTimeout(()=>$('toast').hidden=true,4000)};
 let nCb=0;const jsonp=q=>new Promise((ok,no)=>{const n='cb_'+Date.now()+'_'+nCb++,s=document.createElement('script'),end=f=>{clearTimeout(t);delete window[n];window[n]=()=>{};s.remove();f()},t=setTimeout(()=>end(()=>no(new Error('逾時'))),25000);window[n]=d=>end(()=>d&&d.ok?ok(d):no(new Error(d&&d.msg||'讀取失敗')));s.onerror=()=>end(()=>no(new Error('連線失敗')));s.src=PUBLIC_API+'?'+new URLSearchParams({...q,callback:n});document.head.append(s)});
